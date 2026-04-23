@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <form action="" class="weather-form">
+
+                <!-- Top Row -->
+                <div class="top-row">
+                    <div class="input-box">
+                        <input type="text" placeholder="Search City...">
+                    </div>
+                    <button type="submit" class="search-btn">
+                        <img src="images/search.png" alt="search">
+                    </button>
+                </div>
+                <div class="Error">
+                    <p>Invalid city name</p>
+                </div>
+                <div class="weather">
+                <!-- Second Row -->
+                <div class="secondrow">
+                    <img src="images/mist.png" alt="weather status" class="icon">
+                    <p class="temp">0</p>
+                    <p class="city">Myanmar</p>
+                </div>
+
+                <!-- Third Row -->
+                 <div class="thirdrow">
+                    <div class="firstgroup">
+                        <img src="images/humidity.png" alt="" width="40px">
+                        <div>
+                            <h2 class="humidity">100</h2>
+                            <p>Humidity</p>
+                        </div>
+                    </div>
+
+                    <div class="secondgroup">
+                        <img src="images/wind.png" alt="" width="40px">
+                        <div>
+                            <h2 class="wind">1.85 km/h</h2>
+                            <p>Wind Speed</p>
+                        </div>
+                    </div>
+                 </div>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- Java Script  -->
+     <script src="script.js"></script>
+</body>
+</html>
